@@ -1,0 +1,22 @@
+{
+	"id": "vault-changelog-publisher",
+	"name": "Vault Changelog Publisher",
+	"version": "1.0.0",
+	"changes": [
+		"Initial release of Vault Changelog Publisher."
+	],
+	"tip": "Run Open changelog publisher from the command palette to group milestone notes, validate SemVer tags, and copy Keep a Changelog Markdown.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Vault Changelog Publisher is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "bases-project-portfolio",
+			"name": "Bases Project Portfolio",
+			"blurb": "Track executive project RAG health, budget-vs-actual bars, and portfolio risk registers over Bases files."
+		},
+		{
+			"id": "bases-okr-tracker",
+			"name": "Bases OKR Tracker",
+			"blurb": "Track quarterly objectives, weighted key results, and automatic confidence scoring over Bases files."
+		}
+	]
+}

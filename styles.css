@@ -1,0 +1,124 @@
+.vcp-root {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.vcp-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 8px;
+}
+
+.vcp-title {
+	margin: 0;
+}
+
+.vcp-subtitle {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.vcp-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.vcp-banner {
+	padding: 8px 12px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.vcp-warnings {
+	padding: 8px 12px;
+	border-radius: var(--radius-s);
+	border: 1px solid var(--color-orange);
+	font-size: var(--font-ui-smaller);
+}
+
+.vcp-warning-item {
+	margin: 2px 0;
+}
+
+.vcp-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+	gap: 8px;
+}
+
+.vcp-kpi-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+}
+
+.vcp-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vcp-kpi-value {
+	font-size: var(--font-ui-medium);
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.vcp-release-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.vcp-release-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+
+.vcp-release-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.vcp-semver-badge {
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+}
+
+.vcp-semver-ok {
+	background: var(--color-green);
+	color: var(--text-on-accent);
+}
+
+.vcp-semver-bad {
+	background: var(--color-red);
+	color: var(--text-on-accent);
+}
+
+.vcp-cat-heading {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+	margin-top: 6px;
+}
+
+.vcp-entry-list {
+	margin: 4px 0 6px 18px;
+	padding: 0;
+}
+
+.vcp-empty {
+	padding: 16px;
+	color: var(--text-muted);
+	text-align: center;
+}
